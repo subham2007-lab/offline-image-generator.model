@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+outputs/
+output.png
+.DS_Store
+*.safetensors
+*.bin
