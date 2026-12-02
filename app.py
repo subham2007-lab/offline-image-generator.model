@@ -7,7 +7,7 @@ import streamlit as st
 from diffusers import AutoPipelineForText2Image
 
 st.set_page_config(page_title="Offline Text to Image", page_icon="🎨")
-st.title("🎨 Offline Text to Image")
+st.title("Offline Text to Image")
 st.caption("Runs fully on your Mac. Free and unlimited.")
 
 
