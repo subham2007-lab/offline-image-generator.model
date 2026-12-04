@@ -1,5 +1,8 @@
 open the terminal in vs code and then paste the code to run the app :
 
+git status
+git add .
+git commit -m "Update project files"
 git pull --rebase origin main
 git push -u origin main
 streamlit run app.py --server.address 127.0.0.1 --server.headless true
